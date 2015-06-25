@@ -2,9 +2,9 @@ This wiki documents the use and construction of the KOL Rural Health Application
 
 ## Technical Documentation
 * [Jargon file](jargon-File)
-* Feature list
+* [Feature list](feature-list)
 * Application architecture
-* Module descriptions
+* [Module descriptions](module-descriptions)
 
 ## User Documentation
 * Training documentation
