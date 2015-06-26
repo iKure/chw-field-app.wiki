@@ -9,9 +9,9 @@ This wiki documents the use and construction of the KOL Rural Health Application
 ## User Documentation
 * [CHW Training Guide]
 
-* [Form Creation Instructions](https://docs.google.com/document/d/19bTVysRMmhUytT64uWHsdKJKLzfWnGcfgWOGrm0IWi0/edit)
+* [Form Creation Instructions](https://drive.google.com/file/d/0B2Nw5vOSDcRadEN4NS1RU2pYd1k/view?pli=1)
 
 ## Evaluation Reports
-* [Executive summary](https://www.luminpdf.com/viewer/gSFNS82CF9Fdi8aoN)
-* [Bhovanipur Report](https://docs.google.com/document/d/1rbutrS0w1Sx7--95DMSNUe1xokYCDTQatj7UAU2JAjs/edit)
-* [Bhai Nagar Report](https://docs.google.com/document/d/1ZUXV5Nr3CBYCMCMEk-sAELkG85Ov4qFpeXipJFdPoXo/edit)
+* [Executive summary](https://drive.google.com/file/d/0B2Nw5vOSDcRaaWcxTURLY1pUSGM/view?pli=1)
+* [Bhovanipur Report](https://drive.google.com/file/d/0B2Nw5vOSDcRaelhiYUNWSG03RFk/view?pli=1)
+* [Bhai Nagar Report](https://drive.google.com/file/d/0B2Nw5vOSDcRaazVzRnpVOWx2c1E/view?pli=1)
