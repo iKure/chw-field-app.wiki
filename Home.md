@@ -7,7 +7,7 @@ This wiki documents the use and construction of the KOL Rural Health Application
 * [Module descriptions](module-descriptions)
 
 ## User Documentation
-* [CHW Training Guide]
+* [CHW Training Guide]--> Coming soon
 
 * [Form Creation Instructions](https://drive.google.com/file/d/0B2Nw5vOSDcRadEN4NS1RU2pYd1k/view?pli=1)
 
