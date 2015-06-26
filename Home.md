@@ -8,4 +8,12 @@ This wiki documents the use and construction of the KOL Rural Health Application
 
 ## User Documentation
 * Training documentation
+*[CHW Training Guide]
+
 * Form creation instructions
+*[Survey Guide](https://www.luminpdf.com/viewer/9kZhLFQPPdi4a8c8S)
+
+## Evaluation Reports
+*[Executive summary](https://www.luminpdf.com/viewer/r4PPxgo5iDfGaszi5)
+*[Bhovanipur Report](https://www.luminpdf.com/viewer/AFKimttCrTjATdubc)
+*[Bhai Nagar Report](https://www.luminpdf.com/viewer/kkCtTr4AxH7huL2xM)
